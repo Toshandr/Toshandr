@@ -6,10 +6,10 @@ Most of my experience is in backend development with C# and .NET. I've worked on
 
 Currently, I'm learning Go and exploring machine learning. I'm particularly interested in the practical applications of mathematics and the principles of software development, but I still enjoy coding more :)
 
-![My Interests](https://raw.githubusercontent.com/Toshandr/Toshandr/main/interests.svg?v=2)
-
-![Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Toshandr&theme=nord_dark&bg_color=1B222C&border_color=64748B)
-
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Toshandr/Toshandr/main/interests.svg?v=2" width="48%" alt="My Interests" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Toshandr&theme=nord_dark&bg_color=1B222C&border_color=64748B" width="48%" alt="Languages" />
+</p>
 
 ---
 
