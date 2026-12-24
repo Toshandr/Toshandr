@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200">
+
+  <rect x="1" y="1" width="338" height="198" rx="8"
+        fill="#1B222C" stroke="#64748B"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <text x="22" y="35" font-size="18" font-weight="600"
+          fill="#88C0D0">My Interests</text>
+
+    <g fill="#88C0D0">
+      <circle cx="27" cy="75" r="4"/>
+      <circle cx="27" cy="115" r="4"/>
+      <circle cx="27" cy="155" r="4"/>
+    </g>
+
+    <g font-size="15" fill="#D8DEE9">
+      <text x="44" y="80">Backend Development</text>
+      <text x="44" y="120">Machine Learning</text>
+      <text x="44" y="160">Mathematics</text>
+    </g>
